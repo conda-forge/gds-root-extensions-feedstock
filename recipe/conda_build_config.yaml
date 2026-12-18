@@ -1,0 +1,7 @@
+# gds-frameio-base (and the rest of the GDS stack) is still built only against
+# ldas-tools-framecpp 2.9; the global pin moved to 4.1 when the
+# ldas_tools_framecpp41 migration was closed out. Drop this once gds-frameio
+# has a build against 4.1:
+# https://github.com/conda-forge/gds-frameio-feedstock/pull/18
+ldas_tools_framecpp:
+  - '2.9'
