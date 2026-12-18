@@ -13,7 +13,7 @@ cxx_compiler:
 cxx_compiler_version:
 - '22'
 ldas_tools_framecpp:
-- '4.1'
+- '2.9'
 libboost_headers:
 - '1.90'
 macos_machine:

@@ -15,7 +15,7 @@ cxx_compiler_version:
 docker_image:
 - quay.io/condaforge/linux-anvil-x86_64:alma10
 ldas_tools_framecpp:
-- '4.1'
+- '2.9'
 libboost_headers:
 - '1.90'
 root_base:
